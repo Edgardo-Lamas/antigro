@@ -870,6 +870,11 @@ alguno vuelve a aprobar, el control se aflojó: no son pruebas de estilo. **17 d
    tienen que frenarse.
 
    📌 **El catálogo quedó en 43 recomendaciones entre los dos países.**
+   ✅ **6/12: 44.** Entró *«No reenviar ningún chat, mensaje, correo electrónico, imágenes y
+   vídeos recibidos…»* — Ministerio de Justicia de la PBA («Cuidarnos en Red», sección Grooming),
+   `si_ya_paso`, universal. El hueco lo dejó ver una nota de Infobae sobre ciberacoso escolar: el
+   sistema decía «guardá las capturas» y nunca «no lo reenvíes». **La nota es de bullying y no entra
+   por eso**: entra sólo el consejo, con firma del Estado.
 2. **El barrido de voseo de la interfaz** — quedan unas 30 apariciones en pantallas y textos del
    panel, el alta, la consola y el tour. Los mensajes al chico y el prompt del asistente ya están.
 3. **Las cifras** — el corpus es argentino (Estudio nacional, Grooming Argentina). El material

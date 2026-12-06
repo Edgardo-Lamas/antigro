@@ -485,6 +485,34 @@ export const FUENTES_POR_PAIS: Record<Pais, Fuente[]> = {
       },
     ],
   },
+  /* 🔑 **Entró el 6/12 por un hueco que dejó ver una nota de Infobae** sobre
+     ciberacoso escolar («Los curis…», 6/12/2026), que cita a UNICEF: guardar
+     las capturas «sin contribuir a una nueva difusión». AntiGro decía «guardá
+     todo» y en ningún lado decía «no lo reenvíes». La nota es de bullying y
+     NO entra por eso (ver la ficha que Edgardo sacó el 17/8 en `guia`): entra
+     sólo este consejo, que vale igual —o más— en grooming y sextorsión.
+     📌 Se buscó quién lo dice para grooming, textual y con firma del Estado:
+     esta página lo pone dentro de su sección «Grooming», junto a «no
+     amenazar» y «no hacerse pasar por el chico». */
+  {
+    organismo:
+      "Ministerio de Justicia y Derechos Humanos de la Provincia de Buenos Aires — «Cuidarnos en Red», «¿Dónde denunciar ciberdelitos?» (Grooming)",
+    enlace: "https://cuidarnosenred.mjus.gba.gob.ar/donde-denunciar-ciberdelitos/",
+    verificado: "2026-12-06",
+    recomendaciones: [
+      {
+        momento: "si_ya_paso",
+        alcance: "universal",
+        texto:
+          "No reenviar ningún chat, mensaje, correo electrónico, imágenes y vídeos recibidos. " +
+          "Saca captura de pantalla o fotos desde otro dispositivo.",
+        porQue:
+          "🔴 Es lo que hace un padre para pedir ayuda: se lo manda al otro padre, a la escuela, " +
+          "a un grupo. Con la mejor intención, reenviar la imagen de un chico es volver a " +
+          "difundirla. Y completa al «guardá las capturas» de arriba: guardar sí, reenviar no.",
+      },
+    ],
+  },
   ],
 };
 
