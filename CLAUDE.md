@@ -875,6 +875,8 @@ alguno vuelve a aprobar, el control se aflojó: no son pruebas de estilo. **17 d
    `si_ya_paso`, universal. El hueco lo dejó ver una nota de Infobae sobre ciberacoso escolar: el
    sistema decía «guardá las capturas» y nunca «no lo reenvíes». **La nota es de bullying y no entra
    por eso**: entra sólo el consejo, con firma del Estado.
+   ✅ **Y 45:** de la misma página, *«No es recomendable que personas adultas intenten hacerse pasar
+   por el niño, niña o adolescente para contactar con el acosador…»* — lo pidió él el mismo 6/12.
 2. **El barrido de voseo de la interfaz** — quedan unas 30 apariciones en pantallas y textos del
    panel, el alta, la consola y el tour. Los mensajes al chico y el prompt del asistente ya están.
 3. **Las cifras** — el corpus es argentino (Estudio nacional, Grooming Argentina). El material

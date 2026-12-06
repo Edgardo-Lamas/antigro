@@ -493,7 +493,8 @@ export const FUENTES_POR_PAIS: Record<Pais, Fuente[]> = {
      sólo este consejo, que vale igual —o más— en grooming y sextorsión.
      📌 Se buscó quién lo dice para grooming, textual y con firma del Estado:
      esta página lo pone dentro de su sección «Grooming», junto a «no
-     amenazar» y «no hacerse pasar por el chico». */
+     amenazar» y «no hacerse pasar por el chico». Ése último entró también,
+     a pedido de Edgardo el mismo día: el catálogo no lo tenía. */
   {
     organismo:
       "Ministerio de Justicia y Derechos Humanos de la Provincia de Buenos Aires — «Cuidarnos en Red», «¿Dónde denunciar ciberdelitos?» (Grooming)",
@@ -510,6 +511,16 @@ export const FUENTES_POR_PAIS: Record<Pais, Fuente[]> = {
           "🔴 Es lo que hace un padre para pedir ayuda: se lo manda al otro padre, a la escuela, " +
           "a un grupo. Con la mejor intención, reenviar la imagen de un chico es volver a " +
           "difundirla. Y completa al «guardá las capturas» de arriba: guardar sí, reenviar no.",
+      },
+      {
+        momento: "si_ya_paso",
+        alcance: "universal",
+        texto:
+          "No es recomendable que personas adultas intenten hacerse pasar por el niño, niña o " +
+          "adolescente para contactar con el acosador, ya que puede entorpecer la investigación.",
+        porQue:
+          "🔴 Es la tentación del padre que quiere atraparlo él mismo, y va contra el instinto. " +
+          "Es pariente de «no amenaces al acosador»: si nota algo raro, borra todo y desaparece.",
       },
     ],
   },
